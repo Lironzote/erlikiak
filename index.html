@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Urte baten erlikiak</title>
+<meta name="claude:search" content="Euskarazko kromo bilduma digitala: sobreak irekitzeko minijokoa eta orriz orri pasatzen den albuma. Sobrea hatzarekin urratu, kromoak banan-banan agertu (arraroak, distiratsuak eta holografikoak) eta zure bildumara gordetzen dira. Krema eta koral koloreak, kromo-album klasiko baten itxura. Pokémon TCG Pocket estiloko sobre irekiera.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--coral:#fa5454;--coral2:#f5787e;--gold:#f2b33d;--paper:#fbf8f3;--cream:light-dark(#f0e8de,#1f0d10);--ink:light-dark(#2a0d11,#f6ece4);--wine:#2a0d11;--muted:light-dark(#7a5a5e,#c9aeb0);--line:light-dark(#e3d4c7,#4a2a2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05;margin:0}
+button,a.btn{font:inherit}
+[hidden]{display:none!important}
+.view{min-height:100dvh;display:none;flex-direction:column}.view.on{display:flex}
+.dots{background-image:radial-gradient(light-dark(rgba(42,13,17,.07),rgba(255,255,255,.05)) 1px,transparent 1.5px);background-size:18px 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 26px;border-radius:14px;border:2.5px solid var(--wine);font-weight:800;font-size:17px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(2px)}
+.btn.primary{background:var(--coral);color:#fff;box-shadow:0 5px 0 var(--wine)}
+.btn.primary:active{box-shadow:0 2px 0 var(--wine)}
+.btn.ghost{background:var(--paper);color:var(--wine);box-shadow:0 5px 0 var(--wine)}
+.btn.small{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sticker{display:inline-block;background:var(--coral);color:#fff;font-family:Anton,sans-serif;padding:.18em .55em;transform:rotate(-4deg);box-shadow:3px 3px 0 rgba(0,0,0,.12);border:3px solid #fff}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(14px,env(safe-area-inset-left)) 10px max(14px,env(safe-area-inset-right));padding-top:max(10px,env(safe-area-inset-top))}
+.topbar a{color:inherit;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 6px}
+.chip{font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;background:rgba(250,84,84,.14);color:var(--coral)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HASIERA ============ -->
+<style>
+#v-hasiera{align-items:center;justify-content:safe center;padding:36px 18px 40px;text-align:center;position:relative}
+.frame{position:relative;width:min(100%,520px);background:var(--paper);color:var(--wine);border:3px solid var(--coral);border-radius:22px;padding:58px 22px 30px;box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--coral2),0 24px 50px rgba(42,13,17,.18)}
+.frame .sticker{position:absolute;top:-24px;left:50%;translate:-50%;font-size:30px}
+.fan{display:flex;justify-content:center;margin:6px 0 18px;height:clamp(150px,38vw,190px)}
+.fan .card{width:clamp(100px,27vw,128px);margin:0 -26px;box-shadow:0 10px 24px rgba(42,13,17,.25);animation:bob 5s ease-in-out infinite}
+.fan .card:nth-child(1){rotate:-14deg;translate:0 18px}
+.fan .card:nth-child(2){z-index:2;animation-delay:-1.6s}
+.fan .card:nth-child(3){rotate:14deg;translate:0 18px;animation-delay:-3.2s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+#v-hasiera h1{font-size:clamp(46px,13vw,72px)}
+#v-hasiera h1 em{display:block;font-style:normal;color:var(--coral);font-size:1.25em}
+.sub{display:flex;align-items:center;gap:12px;justify-content:center;font-weight:700;font-size:18px;margin:10px 0 0}
+.sub::before,.sub::after{content:"";height:2px;width:38px;background:var(--wine)}
+.badge{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--coral);color:#fff;font-family:Anton,sans-serif;font-size:21px;border:4px solid var(--paper);box-shadow:0 0 0 3px var(--coral);margin:16px 0 8px}
+.actions{display:grid;gap:16px;margin-top:14px}
+.prog{margin-top:22px;font-size:14px;font-weight:600;color:#7a5a5e}
+.prog .bar{height:10px;border-radius:9px;background:#efe3d8;overflow:hidden;margin-bottom:6px}
+.prog .bar i{display:block;height:100%;width:0;background:var(--coral);border-radius:9px;transition:width .6s}
+@media(max-height:860px) and (min-width:600px){.fan{height:140px;margin-bottom:10px}.fan .card{width:96px}#v-hasiera h1{font-size:50px}.frame{padding-top:46px}.badge{margin:10px 0 4px}}
+.warn{margin:16px auto 0;max-width:520px;background:#fff3cd;color:#5b4300;border-radius:12px;padding:10px 14px;font-size:14px;font-weight:600}
+</style>
+<section id="v-hasiera" class="view dots">
+  <div class="frame">
+    <span class="sticker">KAIXO!</span>
+    <div class="fan" aria-hidden="true">
+      <div class="card"><img src="img/atzea.webp" alt=""></div>
+      <div class="card"><img src="img/atzea.webp" alt=""></div>
+      <div class="card"><img src="img/atzea.webp" alt=""></div>
+    </div>
+    <h1>URTE BATEN<em>ERLIKIAK</em></h1>
+    <p class="sub">Oroitzapenen bilduma</p>
+    <span class="badge">2026</span>
+    <div class="actions">
+      <a class="btn primary" href="#sobrea">Zabaldu kromoak</a>
+      <a class="btn ghost" href="#bilduma">Ikusi zure bilduma</a>
+    </div>
+    <div class="prog"><div class="bar"><i id="progBar"></i></div><span id="progTxt">Kargatzen…</span></div>
+  </div>
+  <p class="warn" id="warn" hidden>Nabigatzaile honek ez du zure bilduma gordeko. Ireki esteka Chrome edo Safari-n.</p>
+</section>
+
+<!-- ============ SOBREA ============ -->
+<style>
+#v-sobrea{background:radial-gradient(120% 80% at 50% 45%,#7a2430 0%,#3a1219 45%,#1a070a 100%);color:#fff;overflow:hidden;position:relative;user-select:none;-webkit-user-select:none}
+#v-sobrea .topbar a{color:#fff}
+#v-sobrea .chip{background:rgba(255,255,255,.12);color:#fff}
+#stage{flex:1;position:relative;display:grid;place-items:center;min-height:440px}
+.hint{text-align:center;font-weight:700;font-size:16px;margin:0 16px 8px;min-height:48px;opacity:.92}
+.ctrl{display:flex;justify-content:center;gap:12px;padding:0 16px max(20px,env(safe-area-inset-bottom));min-height:64px}
+.ctrl .btn{border-color:#fff;background:transparent;color:#fff;box-shadow:none}
+/* sobrea */
+.pack{position:relative;width:min(64vw,270px,40dvh);aspect-ratio:.6;touch-action:none;cursor:grab;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));animation:enter .7s cubic-bezier(.2,1.4,.4,1) both}
+.pack .float{position:absolute;inset:0;animation:float 4s ease-in-out infinite}
+@keyframes enter{from{transform:translateY(60vh) rotate(8deg)}}
+@keyframes float{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.pk{position:absolute;inset:0;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .7s}
+.pk.top{clip-path:inset(0 0 83% 0)}
+.pk.body{clip-path:inset(17% 0 0 0)}
+.skin{position:absolute;inset:0;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#ff7a7a 0%,var(--coral) 40%,#d83a48 100%);color:var(--wine)}
+.skin::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 55%);background-size:250% 100%;animation:sweep 3.5s ease-in-out infinite;mix-blend-mode:soft-light}
+.skin::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px) top/100% 7% no-repeat,repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px) bottom/100% 7% no-repeat}
+.pk-in{position:absolute;inset:21% 9% 18%;background:var(--paper);border-radius:10px;display:grid;place-content:center;text-align:center;gap:4px;box-shadow:inset 0 0 0 3px var(--coral),0 0 0 4px var(--paper)}
+.pk-in .sticker{font-size:clamp(13px,4.5vw,20px);justify-self:center;margin-bottom:6px}
+.pk-in b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(20px,7vw,32px);line-height:1}
+.pk-in em{font-family:Anton,sans-serif;font-style:normal;color:var(--coral);font-size:clamp(25px,9vw,42px);line-height:1}
+.pk-in small{font-weight:800;margin-top:6px}
+.pk-n{position:absolute;bottom:6.5%;left:0;right:0;text-align:center;color:#fff;font-family:Anton,sans-serif;font-size:clamp(15px,4.5vw,20px);letter-spacing:.08em}
+.pk-t{position:absolute;top:8%;left:0;right:0;text-align:center;color:#fff;font-weight:800;font-size:12px;letter-spacing:.2em}
+.cut{position:absolute;left:-4%;right:-4%;top:17%;height:0;border-top:2px dashed rgba(255,255,255,.75);z-index:3}
+.cut i{position:absolute;left:4%;top:-3px;height:4px;width:0;background:#fff;box-shadow:0 0 12px 3px #fff,0 0 24px 6px var(--gold);border-radius:4px}
+.finger{position:absolute;top:calc(17% - 20px);left:0;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 0 8px rgba(255,255,255,.25);z-index:4;pointer-events:none;animation:swipe 2s ease-in-out infinite}
+@keyframes swipe{0%{transform:translateX(-10%);opacity:0}15%{opacity:1}75%{transform:translateX(calc(min(64vw,270px,40dvh) - 30px));opacity:1}100%{opacity:0}}
+.pack.cutting .finger{display:none}
+.pack.torn{cursor:default}.pack.torn .finger,.pack.torn .cut{display:none}
+.pack.torn .pk.top{transform:translate(35%,-90%) rotate(24deg);opacity:0}
+.pack.drop .pk.body{transform:translateY(105%) ;opacity:0}
+@keyframes sweep{0%{background-position:150% 0}60%,100%{background-position:-60% 0}}
+/* kromo pila */
+#stack{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+#stack.live{pointer-events:auto;touch-action:none;cursor:pointer}
+.rc{grid-area:1/1;width:min(66vw,300px,44dvh);perspective:1400px;transition:transform .45s cubic-bezier(.3,.7,.3,1),opacity .45s;transform:translateY(calc(var(--i)*-4px));animation:rise .6s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i)*60ms)}
+@keyframes rise{from{transform:translateY(45vh) scale(.7);opacity:0}}
+.rc .flip{position:relative;aspect-ratio:772/1078;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.2,1.1);transform:rotateY(180deg)}
+.rc.open .flip{transform:rotateY(0)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4.5%/3.2%;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.face.bk{transform:rotateY(180deg);background:#fff}
+.face.bk img{width:100%;height:100%;display:block;object-fit:cover}
+.face .card{width:100%;height:100%;border-radius:0}
+.rc.gone{transform:translateX(calc(var(--dx)*120vw)) rotate(calc(var(--dx)*22deg));opacity:0}
+.tease-r .face.bk{box-shadow:0 0 0 3px var(--gold),0 0 40px 10px rgba(242,179,61,.75);animation:pulse 1.1s ease-in-out infinite}
+.tease-h .face.bk{box-shadow:0 0 0 3px #b6f3ff,0 0 40px 12px rgba(150,120,255,.8);animation:pulse 1.1s ease-in-out infinite}
+.tease-d .face.bk{box-shadow:0 0 0 3px #fff,0 0 34px 8px rgba(255,255,255,.6);animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{filter:brightness(1.18)}}
+.tag{position:absolute;left:50%;top:-18px;translate:-50% 0;display:flex;gap:6px;z-index:5;opacity:0;transition:opacity .3s .4s}
+.rc.open .tag{opacity:1}
+.tag span{font-weight:800;font-size:13px;padding:4px 10px;border-radius:99px;background:#fff;color:var(--wine);white-space:nowrap}
+.tag .n{background:var(--coral);color:#fff}.tag .r{background:var(--gold)}.tag .h{background:linear-gradient(90deg,#ff9bd6,#9be7ff,#fff59b)}
+#burst{position:absolute;width:150vmax;height:150vmax;left:50%;top:50%;translate:-50% -50%;pointer-events:none;opacity:0;transition:opacity .5s;background:repeating-conic-gradient(from 0deg,var(--bc,rgba(242,179,61,.35)) 0 6deg,transparent 6deg 18deg);mask:radial-gradient(closest-side,#000 10%,transparent 70%);-webkit-mask:radial-gradient(closest-side,#000 10%,transparent 70%);animation:spin 18s linear infinite}
+#burst.on{opacity:1}
+@keyframes spin{to{rotate:360deg}}
+/* laburpena */
+#sum{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 16px;background:rgba(26,7,10,.86);backdrop-filter:blur(6px);animation:fade .4s both}
+#sum[hidden]{display:none}
+@keyframes fade{from{opacity:0}}
+#sum h2{font-size:clamp(30px,8vw,44px);margin-bottom:4px}
+#sum p{margin:0 0 16px;opacity:.85;font-weight:600}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:min(100%,420px,62dvh)}
+.sgrid .it{position:relative;animation:rise .5s both;animation-delay:calc(var(--i)*70ms)}
+.sgrid .new{position:absolute;top:-8px;left:50%;translate:-50%;background:var(--coral);color:#fff;font-weight:800;font-size:11px;padding:2px 8px;border-radius:99px;z-index:3;white-space:nowrap}
+.sgrid .dup{position:absolute;bottom:4px;right:4px;background:rgba(0,0,0,.7);color:#fff;font-weight:800;font-size:11px;padding:1px 7px;border-radius:99px;z-index:3}
+#sum .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+#sum .btn.ghost{background:#fff}
+</style>
+<section id="v-sobrea" class="view">
+  <div class="topbar"><a href="#">‹ Hasiera</a><span class="chip" id="packCount"></span></div>
+  <div id="stage">
+    <div id="burst"></div>
+    <div class="pack" id="pack" tabindex="0" role="button" aria-label="Sobrea: irristatu hatza marran zehar irekitzeko, edo sakatu Enter"></div>
+    <div id="stack"></div>
+  </div>
+  <p class="hint" id="hint"></p>
+  <div class="ctrl"><button class="btn small" id="skip" hidden>Saltatu</button></div>
+  <div id="sum" hidden>
+    <h2>Sobreko kromoak</h2>
+    <p id="sumTxt"></p>
+    <div class="sgrid" id="sgrid"></div>
+    <div class="row">
+      <button class="btn primary" id="again">Beste sobre bat</button>
+      <a class="btn ghost" href="#bilduma">Ikusi bilduma</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BILDUMA ============ -->
+<style>
+#v-bilduma{background:light-dark(#e9ddd0,#160709);height:100dvh;overflow:hidden}
+#bookArea{flex:1;display:grid;place-items:center;padding:4px 10px;min-height:0}
+#bookBox{position:relative}
+.page{background:var(--paper);color:var(--wine);overflow:hidden}
+.page.hard{background:var(--paper)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.pg{position:absolute;inset:0;container-type:inline-size;background-image:radial-gradient(rgba(42,13,17,.06) 1px,transparent 1.5px);background-size:4.5cqw 4.5cqw;display:grid;align-content:center;padding:5cqw}
+.pg::before{content:"";position:absolute;inset:2.6cqw;border:.5cqw solid var(--coral2);border-radius:3cqw;pointer-events:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3cqw;position:relative}
+.slot{all:unset;box-sizing:border-box;position:relative;aspect-ratio:772/1078;border-radius:1.4cqw;display:grid;place-items:center;cursor:default}
+.slot.empty{border:.5cqw dashed rgba(250,84,84,.45);background:rgba(250,84,84,.05)}
+.slot.empty span{font-family:Anton,sans-serif;font-size:9cqw;color:rgba(250,84,84,.4)}
+.slot.has{cursor:pointer}
+.slot.has *{pointer-events:none}
+.slot .card{width:100%;height:100%;box-shadow:0 .8cqw 1.6cqw rgba(42,13,17,.25);rotate:var(--r,0deg)}
+.slot .cnt{position:absolute;bottom:-1.5cqw;right:-1.5cqw;background:var(--wine);color:#fff;font-weight:800;font-size:3cqw;padding:.4cqw 1.6cqw;border-radius:9cqw;z-index:3}
+.tile{display:grid;place-content:center;text-align:center;gap:1cqw}
+.tile .sticker{font-size:3.8cqw;border-width:.6cqw;justify-self:center}
+.tile b{font-family:Anton,sans-serif;font-weight:400;font-size:12cqw;line-height:1;color:var(--coral)}
+.tile small{font-weight:700;font-size:3.2cqw}
+.backc{position:absolute;inset:0;container-type:inline-size;display:grid;place-content:center;text-align:center;gap:3cqw;padding:10cqw;background:var(--paper);background-image:radial-gradient(rgba(42,13,17,.07) 1px,transparent 1.5px);background-size:4.5cqw 4.5cqw}
+.backc::before{content:"";position:absolute;inset:4cqw;border:.7cqw solid var(--coral);border-radius:4cqw}
+.backc .sticker{font-size:7cqw;justify-self:center;border-width:.8cqw}
+.backc h2{font-size:10cqw}.backc h2 em{display:block;font-style:normal;color:var(--coral);font-size:1.3em}
+.backc p{margin:0;font-weight:700;font-size:4.2cqw}
+.backc .big{font-family:Anton,sans-serif;font-size:16cqw;color:var(--coral);line-height:1}
+.pager{display:flex;align-items:center;justify-content:center;gap:16px;padding:8px 16px max(14px,env(safe-area-inset-bottom))}
+.pager button{width:52px;height:52px;border-radius:50%;border:2.5px solid var(--wine);background:var(--paper);color:var(--wine);font-size:24px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 var(--wine)}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager span{font-weight:700;min-width:120px;text-align:center}
+/* zoom */
+#zoom{position:fixed;inset:0;z-index:50;background:rgba(26,7,10,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;color:#fff;animation:fade .25s both}
+#zoom[hidden]{display:none}
+.zc{width:min(78vw,360px,62dvh);perspective:1400px;cursor:pointer;touch-action:none}
+.zc .flip{position:relative;aspect-ratio:772/1078;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.2,1.1)}
+.zc.back .flip{transform:rotateY(180deg)}
+.zc .tilt{transition:transform .2s ease-out}
+#zInfo{margin:0;font-weight:700;text-align:center}
+</style>
+<section id="v-bilduma" class="view">
+  <div class="topbar"><a href="#">‹ Hasiera</a><span class="chip" id="albProg"></span></div>
+  <div id="bookArea"><div id="bookBox"></div></div>
+  <nav class="pager"><button id="pPrev" aria-label="Aurreko orria">‹</button><span id="pInfo"></span><button id="pNext" aria-label="Hurrengo orria">›</button></nav>
+</section>
+<div id="zoom" hidden>
+  <div class="zc" id="zc"><div class="tilt" id="ztilt"><div class="flip"><div class="face" id="zFront"></div><div class="face bk"><img src="img/atzea.webp" alt="Kromoaren atzealdea"></div></div></div></div>
+  <p id="zInfo"></p>
+  <button class="btn small" id="zClose" style="border-color:#fff;background:transparent;color:#fff">Itxi</button>
+</div>
+
+<!-- ============ KROMOEN EFEKTUAK ============ -->
+<style>
+.card{position:relative;aspect-ratio:772/1078;border-radius:4.5%/3.2%;overflow:hidden;background:#fff;isolation:isolate}
+.card img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
+.card .sh{position:absolute;inset:0;pointer-events:none;z-index:2}
+.fx-holografikoa .sh{background:linear-gradient(115deg,transparent 5%,rgba(255,70,190,.75) 22%,rgba(70,220,255,.75) 38%,rgba(255,245,90,.75) 54%,rgba(80,255,150,.7) 70%,rgba(160,110,255,.75) 86%,transparent 98%);background-size:300% 300%;background-position:var(--px,0%) var(--py,50%);mix-blend-mode:color-dodge;opacity:.5;animation:holo 5s ease-in-out infinite alternate}
+.fx-holografikoa .sh::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 2px),radial-gradient(circle at 40% 80%,#fff 0 1px,transparent 2px);background-size:23% 17%;mix-blend-mode:overlay;opacity:.9}
+.card.track .sh{animation:none}
+@keyframes holo{from{background-position:0% 30%}to{background-position:100% 70%}}
+.fx-distira .sh{background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.85) 48%,rgba(255,250,220,.4) 52%,transparent 62%);background-size:260% 100%;mix-blend-mode:screen;animation:sweep 3.2s ease-in-out infinite}
+.fx-distira .sh::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,#fff 0 1.2px,transparent 2.5px),radial-gradient(circle at 80% 70%,#fff 0 1.2px,transparent 2.5px);background-size:31% 23%;animation:twinkle 1.6s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.15}to{opacity:.95}}
+.card.rare{box-shadow:0 0 0 2px var(--gold),0 0 18px 2px rgba(242,179,61,.8)!important}
+.card.rare::after{content:"★";position:absolute;z-index:3;top:2.5%;right:3.5%;width:1.7em;height:1.7em;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--wine);font-size:clamp(9px,3.5cqw,15px);font-weight:800;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.rc .card.rare::after,.zc .card.rare::after{font-size:16px}
+</style>
+
+<!-- ============ ADMIN ============ -->
+<style>
+#v-admin{background:var(--cream)}
+.adm{width:min(100%,860px);margin:0 auto;padding:6px 16px 60px}
+.adm h1{font-size:clamp(32px,7vw,44px);margin:6px 0 4px}
+.adm .lead{color:var(--muted);margin:0 0 18px}
+.lock{max-width:340px;margin:12vh auto 0;text-align:center;display:grid;gap:14px;padding:0 16px}
+.lock h1{font-size:40px}
+input,select{font:inherit;font-size:16px;min-height:44px;border:2px solid var(--line);border-radius:10px;padding:0 10px;background:light-dark(#fff,#2a1418);color:var(--ink)}
+input:focus,select:focus{border-color:var(--coral);outline:none}
+.lock input{text-align:center;font-size:22px;letter-spacing:.3em}
+.err{color:var(--coral);font-weight:700;min-height:1.5em;margin:0}
+.panel{background:light-dark(#fff,#2a1418);border-radius:16px;padding:16px;margin-bottom:16px;border:1.5px solid var(--line)}
+.sumline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.total{font-family:Anton,sans-serif;font-size:34px;line-height:1}
+.total.bad{color:var(--coral)}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools .btn{box-shadow:none;border-width:2px}
+.lbl{display:flex;align-items:center;gap:8px;font-weight:600}
+.rows{display:grid;gap:8px}
+.r{display:grid;grid-template-columns:52px minmax(0,1fr) auto 110px;align-items:center;gap:10px;background:light-dark(#fff,#2a1418);border:1.5px solid var(--line);border-radius:12px;padding:8px 10px}
+.th{position:relative;width:52px}.th img{width:100%;border-radius:4px;display:block}
+.r .num{position:absolute;left:-6px;top:-6px;background:var(--wine);color:#fff;font-family:Anton,sans-serif;font-size:14px;min-width:24px;height:24px;border-radius:12px;display:grid;place-items:center;padding:0 5px}
+.r .pc{display:flex;align-items:center;gap:4px}
+.r .pc input{width:72px;text-align:right}
+.r small{grid-column:2/-1;color:var(--muted);font-size:13px;margin-top:-4px}
+.chk{display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--coral)}
+@media(max-width:560px){.r{grid-template-columns:52px minmax(0,1fr) auto;row-gap:2px}.th{grid-row:span 3;align-self:start}.r .chk{grid-column:2}.r .pc{grid-column:3;grid-row:1}.r select{grid-column:2;grid-row:1}}
+.save{position:sticky;bottom:0;padding:12px 0 max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--cream) 30%);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.toast{font-weight:700;color:#1d7a46}
+</style>
+<section id="v-admin" class="view">
+  <div class="topbar"><a href="#">‹ Hasiera</a><span class="chip">Administrazioa</span></div>
+  <form class="lock" id="lock">
+    <h1>Sarbide pribatua</h1>
+    <label for="pin">Sartu PINa</label>
+    <input id="pin" type="password" inputmode="numeric" autocomplete="off">
+    <p class="err" id="pinErr"></p>
+    <button class="btn primary" type="submit">Sartu</button>
+  </form>
+  <div class="adm" id="adm" hidden>
+    <h1>Kromoen ezarpenak</h1>
+    <p class="lead">Kromo bakoitzaren efektua, arraroa den ala ez, eta sobre batean agertzeko probabilitatea. Ehunekoen batura 100 izan behar da.</p>
+    <div class="panel">
+      <div class="sumline">
+        <div><div class="total" id="tot">100%</div><small id="totTxt">Batura</small></div>
+        <div class="tools">
+          <button class="btn ghost small" type="button" id="eq">Denak berdin</button>
+          <button class="btn ghost small" type="button" id="norm">Doitu 100era</button>
+        </div>
+        <label class="lbl">Albumeko kromo kopurua <input id="guztira" type="number" min="1" max="999" style="width:84px"></label>
+      </div>
+    </div>
+    <div class="rows" id="rows"></div>
+    <div class="panel" style="margin-top:16px">
+      <b>Beste tresna batzuk</b>
+      <div class="tools" style="margin-top:10px">
+        <label class="lbl">PIN berria <input id="newPin" type="password" inputmode="numeric" autocomplete="new-password" style="width:120px"></label>
+        <button class="btn ghost small" type="button" id="resetCol">Gailu honetako bilduma ezabatu</button>
+        <button class="btn ghost small" type="button" id="dropDraft">Argitaratutako ezarpenetara itzuli</button>
+      </div>
+      <div class="tools" id="ghBox" style="margin-top:14px" hidden>
+        <label class="lbl">GitHub gakoa <input id="ghTok" type="password" autocomplete="off" placeholder="github_pat_…" style="width:220px"></label>
+        <button class="btn ghost small" type="button" id="ghSaveTok">Gakoa gorde gailu honetan</button>
+        <small id="ghState" style="align-self:center;color:var(--muted)"></small>
+      </div>
+    </div>
+    <div class="save">
+      <button class="btn primary" type="button" id="saveCfg">Gorde</button>
+      <button class="btn ghost small" type="button" id="copyCfg">Kopiatu konfigurazioa</button>
+      <span class="toast" id="toast" role="status"></span>
+    </div>
+  </div>
+</section>
+
+<script src="page-flip.browser.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const K_COL='erlikiak.bilduma',K_CFG='erlikiak.ezarpenak';
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const storageOK=(()=>{try{localStorage.setItem('_t','1');localStorage.removeItem('_t');return true}catch(e){return false}})();
+let BASE=null,CFG=null,COL=store.get(K_COL)||{k:{},sobreak:0};
+if(!COL.k)COL={k:{},sobreak:0};
+const saveCol=()=>store.set(K_COL,COL);
+const nums=()=>Object.keys(CFG.kromoak).map(Number).filter(n=>n>0).sort((a,b)=>a-b);
+const info=n=>CFG.kromoak[n]||{efektua:'normala',arraroa:false,ehunekoa:0};
+const rank=n=>{const c=info(n);return (c.arraroa?3:0)+(c.efektua==='holografikoa'?2:c.efektua==='distira'?1:0)};
+const fx=n=>{const c=info(n);return 'fx-'+(c.efektua||'normala')+(c.arraroa?' rare':'')};
+const cardHTML=n=>`<div class="card ${fx(n)}"><img src="img/${+n}.webp" alt="${+n}. kromoa" draggable="false" loading="lazy"><i class="sh"></i></div>`;
+const owned=()=>nums().filter(n=>COL.k[n]>0).length;
+const total=()=>Math.max(+CFG.guztira||0,...nums());
+
+/* ---------- holo jarraipena ---------- */
+document.addEventListener('pointermove',e=>{
+  const c=e.target.closest&&e.target.closest('.fx-holografikoa');if(!c)return;
+  const r=c.getBoundingClientRect();c.classList.add('track');
+  c.style.setProperty('--px',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--py',((e.clientY-r.top)/r.height*100)+'%');
+},{passive:true});
+
+/* ---------- hasiera ---------- */
+function renderHome(){
+  const o=owned(),t=total();
+  $('#progBar').style.width=(t?o/t*100:0)+'%';
+  $('#progTxt').textContent=`Zure bilduma: ${o} / ${t} kromo`;
+  $('#warn').hidden=storageOK;
+}
+
+/* ---------- sobrea ---------- */
+const SKIN=`<div class="skin"><div class="pk-t">KAIXO! · SOBREA</div><div class="pk-in"><span class="sticker">KAIXO!</span><b>URTE BATEN</b><em>ERLIKIAK</em><small>2026</small></div><div class="pk-n">6 KROMO</div></div>`;
+let P=null; // sobrearen egoera
+function draw(){
+  const list=nums().map(n=>[n,Math.max(0,+info(n).ehunekoa||0)]).filter(x=>x[1]>0);
+  const sum=list.reduce((a,x)=>a+x[1],0);if(!sum)return null;
+  const out=[];for(let i=0;i<6;i++){let r=Math.random()*sum;for(const [n,w] of list){r-=w;if(r<=0){out.push(n);break}}if(out.length<i+1)out.push(list[list.length-1][0])}
+  return out;
+}
+function newPack(){
+  $('#sum').hidden=true;$('#skip').hidden=true;$('#burst').classList.remove('on');
+  $('#stack').innerHTML='';$('#stack').classList.remove('live');
+  const pk=$('#pack');pk.className='pack';pk.style.display='';
+  pk.innerHTML=`<div class="float"><div class="pk top">${SKIN}</div><div class="pk body">${SKIN}</div><div class="cut"><i id="cutP"></i></div><div class="finger"></div></div>`;
+  P={phase:'cut',min:1,max:0,cards:null,idx:0};
+  $('#hint').textContent='Irristatu hatza marra zuritik sobrea irekitzeko';
+  $('#packCount').textContent=`${COL.sobreak||0} sobre irekita`;
+}
+function packPos(e){const r=$('#pack').getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height}}
+$('#pack').addEventListener('pointerdown',e=>{if(!P||P.phase!=='cut')return;$('#pack').setPointerCapture(e.pointerId);const p=packPos(e);P.down=true;P.min=P.max=p.x;$('#pack').classList.add('cutting')});
+$('#pack').addEventListener('pointermove',e=>{
+  if(!P||P.phase!=='cut'||!P.down)return;const p=packPos(e);
+  if(p.y<-.15||p.y>.45)return;
+  P.min=Math.min(P.min,Math.max(0,p.x));P.max=Math.max(P.max,Math.min(1,p.x));
+  const span=P.max-P.min,cp=$('#cutP');cp.style.left=(4+P.min*92)+'%';cp.style.width=(span*92)+'%';
+  if(span>.72)tear();
+});
+const endCut=()=>{if(!P||P.phase!=='cut')return;P.down=false;$('#pack').classList.remove('cutting');const cp=$('#cutP');if(cp){cp.style.width=0}};
+$('#pack').addEventListener('pointerup',endCut);$('#pack').addEventListener('pointercancel',endCut);
+$('#pack').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&P&&P.phase==='cut'){e.preventDefault();tear()}});
+function tear(){
+  const got=draw();
+  if(!got){$('#hint').textContent='Ez dago kromorik sobrean jartzeko. Administratzaileak ehunekoak ezarri behar ditu.';return}
+  P.phase='open';const pk=$('#pack');pk.classList.add('torn');
+  if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}
+  // bildumara gorde (berehala, erdian irtenez gero ere ez galtzeko)
+  const seen={};P.cards=got.sort((a,b)=>rank(a)-rank(b)).map(n=>{const isNew=!(COL.k[n]>0)&&!seen[n];seen[n]=1;COL.k[n]=(COL.k[n]||0)+1;return{n,isNew}});
+  COL.sobreak=(COL.sobreak||0)+1;saveCol();
+  setTimeout(()=>{pk.classList.add('drop');buildStack()},550);
+  setTimeout(()=>{pk.style.display='none'},1200);
+}
+function label(n){const c=info(n),t=[];if(c.arraroa)t.push('<span class="r">★ ARRAROA</span>');if(c.efektua==='holografikoa')t.push('<span class="h">HOLOGRAFIKOA</span>');if(c.efektua==='distira')t.push('<span>DISTIRATSUA</span>');return t.join('')}
+function buildStack(){
+  const st=$('#stack'),L=P.cards.length;
+  st.innerHTML=P.cards.map((c,i)=>{const k=L-1-i,cc=P.cards[k],inf=info(cc.n);
+    const tease=inf.arraroa?'tease-r':inf.efektua==='holografikoa'?'tease-h':inf.efektua==='distira'?'tease-d':'';
+    return `<div class="rc" data-k="${k}" data-tease="${tease}" style="--i:${i}"><div class="tag">${cc.isNew?'<span class="n">BERRIA!</span>':''}${label(cc.n)}</div><div class="flip"><div class="face">${cardHTML(cc.n)}</div><div class="face bk"><img src="img/atzea.webp" alt=""></div></div></div>`}).join('');
+  P.idx=0;st.classList.add('live');$('#skip').hidden=false;prep();
+}
+const cur=()=>$(`#stack .rc[data-k="${P.idx}"]`);
+function prep(){const c=cur();if(!c)return;const t=c.dataset.tease;if(t)c.classList.add(t);$('#hint').textContent=`Sakatu kromoari buelta emateko · ${P.idx+1} / ${P.cards.length}`}
+function flipCur(){
+  const c=cur();if(!c||c.classList.contains('open'))return;c.classList.remove('tease-r','tease-h','tease-d');c.classList.add('open');
+  const inf=info(P.cards[P.idx].n),b=$('#burst');
+  if(inf.arraroa||inf.efektua!=='normala'){b.style.setProperty('--bc',inf.arraroa?'rgba(242,179,61,.4)':inf.efektua==='holografikoa'?'rgba(160,140,255,.38)':'rgba(255,255,255,.22)');b.classList.add('on');if(navigator.vibrate)try{navigator.vibrate([40,40,80])}catch(e){}}
+  $('#hint').textContent=P.idx<P.cards.length-1?`Irristatu edo sakatu hurrengoa ikusteko · ${P.idx+1} / ${P.cards.length}`:'Sakatu laburpena ikusteko';
+}
+function dismiss(dir){
+  const c=cur();if(!c)return;c.style.setProperty('--dx',dir);c.classList.add('gone');$('#burst').classList.remove('on');
+  P.idx++;setTimeout(()=>c.remove(),460);
+  if(P.idx>=P.cards.length)setTimeout(summary,300);else prep();
+}
+let sx=null;
+$('#stack').addEventListener('pointerdown',e=>{if(P&&P.phase==='open')sx=e.clientX});
+$('#stack').addEventListener('pointerup',e=>{
+  if(sx===null||!P||P.phase!=='open')return;const dx=e.clientX-sx;sx=null;const c=cur();if(!c)return;
+  if(!c.classList.contains('open')){flipCur();return}
+  dismiss(Math.abs(dx)>40?Math.sign(dx):-1);
+});
+document.addEventListener('keydown',e=>{if(location.hash!=='#sobrea'||!P||P.phase!=='open'||$('#sum').hidden===false)return;if(e.key==='Enter'||e.key===' '||e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const c=cur();if(!c)return;c.classList.contains('open')?dismiss(e.key==='ArrowRight'?1:-1):flipCur()}});
+function summary(){
+  if(!P)return;P.phase='done';$('#stack').classList.remove('live');$('#stack').innerHTML='';$('#skip').hidden=true;$('#burst').classList.remove('on');
+  const nw=P.cards.filter(c=>c.isNew).length;
+  $('#sumTxt').textContent=`${nw} berri · ${P.cards.length-nw} errepikatu · Bilduma: ${owned()} / ${total()}`;
+  $('#sgrid').innerHTML=[...P.cards].sort((a,b)=>a.n-b.n).map((c,i)=>`<div class="it" style="--i:${i}">${c.isNew?'<span class="new">BERRIA</span>':''}${cardHTML(c.n)}${COL.k[c.n]>1?`<span class="dup">x${COL.k[c.n]}</span>`:''}</div>`).join('');
+  $('#sum').hidden=false;$('#hint').textContent='';
+  $('#packCount').textContent=`${COL.sobreak||0} sobre irekita`;
+}
+$('#skip').addEventListener('click',summary);
+$('#again').addEventListener('click',newPack);
+
+/* ---------- albuma ---------- */
+let book=null;
+function pagesHTML(){
+  const t=total(),N=Math.ceil(t/8),have=new Set(nums()),out=[];
+  out.push(`<div class="page cover" data-density="hard"><img src="img/azala.webp" alt="Urte baten erlikiak — azala"></div>`);
+  for(let p=0;p<N;p++){
+    let cells='';
+    for(let s=0;s<8;s++){const n=p*8+s+1;
+      if(n>t){cells+='<div></div>';continue}
+      const c=COL.k[n]||0;
+      cells+=have.has(n)&&c>0?`<button class="slot has" data-n="${n}" aria-label="${n}. kromoa" style="--r:${((n*37)%5-2)*.6}deg">${cardHTML(n)}${c>1?`<b class="cnt">x${c}</b>`:''}</button>`:`<div class="slot empty"><span>${n}</span></div>`;
+    }
+    cells+=`<div class="tile"><span class="sticker">KAIXO!</span><b>${p+1}</b><small>orria</small></div>`;
+    out.push(`<div class="page"><div class="pg"><div class="grid">${cells}</div></div></div>`);
+  }
+  if(N%2)out.push(`<div class="page"><div class="pg"><div class="tile" style="opacity:.5"><span class="sticker">KAIXO!</span><small>Oroitzapen gehiagorentzat</small></div></div></div>`);
+  const o=owned(),done=o>=t;
+  out.push(`<div class="page" data-density="hard"><div class="backc"><span class="sticker">KAIXO!</span><h2>URTE BATEN<em>ERLIKIAK</em></h2><div class="big">${o}/${t}</div><p>${done?'Bilduma osatu duzu! Zorionak!':'Jarraitu sobreak irekitzen bilduma osatzeko.'}</p><p style="opacity:.7">Oroitzapenen bilduma · 2026</p></div></div>`);
+  return out;
+}
+function openAlbum(){
+  if(book){try{book.destroy()}catch(e){}book=null}
+  const box=$('#bookBox');box.innerHTML='';
+  const area=$('#bookArea').getBoundingClientRect(),R=1100/1556;
+  const aw=area.width-20,ah=area.height-8,spread=aw>ah*1.15;
+  const pw=Math.floor(spread?Math.min(aw/2,ah*R):Math.min(aw,ah*R)),W=spread?pw*2:pw;
+  box.style.width=W+'px';
+  const el=document.createElement('div');box.appendChild(el);
+  el.innerHTML=pagesHTML().join('');
+  book=new St.PageFlip(el,{width:1100,height:1556,size:'stretch',minWidth:spread?40:Math.floor(W/2)+1,maxWidth:pw+2,minHeight:40,maxHeight:6000,showCover:true,usePortrait:true,mobileScrollSupport:false,maxShadowOpacity:.45,flippingTime:750,disableFlipByClick:true,swipeDistance:25});
+  book.loadFromHTML(el.querySelectorAll('.page'));
+  book.on('flip',pager);book.on('init',pager);
+  setTimeout(pager,50);
+  $('#albProg').textContent=`${owned()} / ${total()}`;
+}
+function pager(){
+  if(!book)return;const i=book.getCurrentPageIndex(),n=book.getPageCount();
+  $('#pPrev').disabled=i<=0;$('#pNext').disabled=i>=n-1||(book.getOrientation&&book.getOrientation()==='landscape'&&i>=n-2&&i!==0);
+  $('#pInfo').textContent=i===0?'Azala':i>=n-1?'Kontrazala':`${i}. orria`+(book.getOrientation()==='landscape'&&i+1<n-1?` – ${i+1}.`:'');
+}
+$('#pPrev').addEventListener('click',()=>book&&book.flipPrev());
+$('#pNext').addEventListener('click',()=>book&&book.flipNext());
+document.addEventListener('keydown',e=>{if(location.hash!=='#bilduma'||!book||!$('#zoom').hidden)return;if(e.key==='ArrowRight')book.flipNext();if(e.key==='ArrowLeft')book.flipPrev()});
+let rt;addEventListener('resize',()=>{if(location.hash!=='#bilduma')return;clearTimeout(rt);rt=setTimeout(()=>{const pg=book?book.getCurrentPageIndex():0;openAlbum();if(pg)book.turnToPage(pg)},250)});
+$('#bookBox').addEventListener('click',e=>{const b=e.target.closest('.slot.has');if(b)zoom(+b.dataset.n)});
+function zoom(n){
+  const c=info(n),t=[];if(c.efektua==='holografikoa')t.push('Holografikoa');if(c.efektua==='distira')t.push('Distiratsua');if(c.arraroa)t.push('★ Arraroa');
+  $('#zFront').innerHTML=cardHTML(n);$('#zc').classList.remove('back');
+  $('#zInfo').textContent=`${n}. kromoa`+(COL.k[n]>1?` · x${COL.k[n]}`:'')+(t.length?' · '+t.join(' · '):'')+' — sakatu buelta emateko';
+  $('#zoom').hidden=false;
+}
+$('#zc').addEventListener('click',()=>$('#zc').classList.toggle('back'));
+$('#zc').addEventListener('pointermove',e=>{const r=$('#zc').getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;$('#ztilt').style.transform=`rotateY(${x*18}deg) rotateX(${-y*18}deg)`});
+$('#zc').addEventListener('pointerleave',()=>{$('#ztilt').style.transform=''});
+const closeZoom=()=>{$('#zoom').hidden=true};
+$('#zClose').addEventListener('click',closeZoom);
+$('#zoom').addEventListener('click',e=>{if(e.target.id==='zoom')closeZoom()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#zoom').hidden)closeZoom()});
+
+/* ---------- admin ---------- */
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+let D=null,unlocked=false;
+$('#lock').addEventListener('submit',async e=>{e.preventDefault();const h=await sha($('#pin').value.trim());if(h===CFG.pin){unlocked=true;$('#pin').value='';$('#pinErr').textContent='';showAdmin()}else $('#pinErr').textContent='PIN okerra'});
+function showAdmin(){
+  $('#lock').hidden=unlocked;$('#adm').hidden=!unlocked;if(!unlocked)return;
+  D=JSON.parse(JSON.stringify(CFG));$('#guztira').value=D.guztira;ghUI();
+  $('#rows').innerHTML=nums().map(n=>{const c=D.kromoak[n];return `<div class="r" data-n="${n}"><div class="th"><img src="img/${n}.webp" alt=""><span class="num">${n}</span></div>
+  <select aria-label="${n}. kromoaren efektua" data-f="efektua"><option value="normala">Normala</option><option value="distira">Distiratsua</option><option value="holografikoa">Holografikoa</option></select>
+  <label class="chk"><input type="checkbox" data-f="arraroa">Arraroa</label>
+  <span class="pc"><input type="number" min="0" max="100" step="0.01" inputmode="decimal" data-f="ehunekoa" aria-label="${n}. kromoaren ehunekoa">%</span><small></small></div>`}).join('');
+  $$('#rows .r').forEach(r=>{const c=D.kromoak[r.dataset.n];r.querySelector('select').value=c.efektua||'normala';r.querySelector('[data-f=arraroa]').checked=!!c.arraroa;r.querySelector('[data-f=ehunekoa]').value=c.ehunekoa});
+  calc();
+}
+function calc(){
+  const s=nums().reduce((a,n)=>a+(+D.kromoak[n].ehunekoa||0),0),ok=Math.abs(s-100)<.05;
+  $('#tot').textContent=(Math.round(s*100)/100)+'%';$('#tot').classList.toggle('bad',!ok);
+  $('#totTxt').textContent=ok?'Batura zuzena':'Batura ez da 100 (proportzioan aplikatuko da)';
+  $$('#rows .r').forEach(r=>{const p=s?(+D.kromoak[r.dataset.n].ehunekoa||0)/s:0,pack=1-Math.pow(1-p,6);r.querySelector('small').textContent=`Sobre batean gutxienez behin: %${(pack*100).toFixed(1)} · ~${p?Math.round(1/pack):'∞'} sobretik behin`});
+}
+$('#rows').addEventListener('input',e=>{const r=e.target.closest('.r');if(!r)return;const f=e.target.dataset.f,c=D.kromoak[r.dataset.n];c[f]=f==='arraroa'?e.target.checked:f==='ehunekoa'?Math.max(0,+e.target.value||0):e.target.value;calc()});
+$('#rows').addEventListener('change',e=>$('#rows').dispatchEvent(new Event('input')));
+$('#guztira').addEventListener('input',e=>{D.guztira=Math.max(1,+e.target.value||1)});
+$('#eq').addEventListener('click',()=>{const L=nums(),v=Math.round(10000/L.length)/100;L.forEach(n=>D.kromoak[n].ehunekoa=v);$$('#rows [data-f=ehunekoa]').forEach(i=>i.value=v);calc()});
+$('#norm').addEventListener('click',()=>{const L=nums(),s=L.reduce((a,n)=>a+(+D.kromoak[n].ehunekoa||0),0);if(!s)return;L.forEach(n=>D.kromoak[n].ehunekoa=Math.round(D.kromoak[n].ehunekoa/s*10000)/100);$$('#rows .r').forEach(r=>r.querySelector('[data-f=ehunekoa]').value=D.kromoak[r.dataset.n].ehunekoa);calc()});
+const toast=t=>{$('#toast').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').textContent='',5000)};
+/* GitHub Pages-en: ezarpenak zuzenean argitaratu */
+const GH=(()=>{const m=location.hostname.match(/^([\w-]+)\.github\.io$/i);if(!m)return null;const seg=location.pathname.split('/').filter(Boolean)[0];return{owner:m[1],repo:seg&&!/\.html?$/.test(seg)?seg:m[1]+'.github.io'}})();
+const K_GH='erlikiak.gh';
+function ghUI(){$('#ghBox').hidden=!GH;if(GH)$('#ghState').textContent=store.get(K_GH)?'Gakoa gordeta: "Gorde" sakatzean denentzat argitaratuko da.':'Gakorik gabe, aldaketak gailu honetan bakarrik gordeko dira.'}
+$('#ghSaveTok').addEventListener('click',()=>{const t=$('#ghTok').value.trim();t?store.set(K_GH,t):store.del(K_GH);$('#ghTok').value='';ghUI();toast(t?'Gakoa gordeta':'Gakoa ezabatuta')});
+async function ghPublish(cfg){
+  const tok=store.get(K_GH);if(!GH||!tok)return false;
+  const url=`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/config.json`,h={Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'};
+  const cur=await fetch(url,{headers:h,cache:'no-store'});if(!cur.ok)throw new Error('irakurri '+cur.status);
+  const {sha:fsha}=await cur.json(),bytes=new TextEncoder().encode(JSON.stringify(cfg,null,1)+'\n');let bin='';bytes.forEach(b=>bin+=String.fromCharCode(b));
+  const r=await fetch(url,{method:'PUT',headers:h,body:JSON.stringify({message:'Kromoen ezarpenak eguneratu (admin)',content:btoa(bin),sha:fsha})});
+  if(!r.ok)throw new Error('idatzi '+r.status);return true;
+}
+$('#saveCfg').addEventListener('click',async()=>{
+  const np=$('#newPin').value.trim();if(np){if(np.length<4){toast('PINak gutxienez 4 zenbaki');return}D.pin=await sha(np);$('#newPin').value=''}
+  const pub={...D};delete pub.oinarria;
+  if(GH&&store.get(K_GH)){
+    pub.eguneratua=new Date().toISOString();toast('Argitaratzen…');
+    try{await ghPublish(pub);D=pub;CFG={...pub,oinarria:pub.eguneratua};store.set(K_CFG,CFG);toast('Argitaratuta! 1-2 minututan denek ikusiko dute.');return}
+    catch(e){toast('Ezin izan da argitaratu ('+e.message+'). Egiaztatu gakoa. Gailu honetan gorde da.')}
+  }
+  D.oinarria=BASE.eguneratua;CFG=JSON.parse(JSON.stringify(D));store.set(K_CFG,CFG);
+  if(!(GH&&store.get(K_GH)))toast('Gordeta gailu honetan. Denentzat aplikatzeko, argitaratu egin behar da.');
+});
+$('#copyCfg').addEventListener('click',async()=>{const c={...D};delete c.oinarria;try{await navigator.clipboard.writeText(JSON.stringify(c,null,1));toast('Konfigurazioa kopiatuta')}catch(e){toast('Ezin izan da kopiatu')}});
+$('#resetCol').addEventListener('click',()=>{if($('#resetCol').dataset.sure){COL={k:{},sobreak:0};saveCol();delete $('#resetCol').dataset.sure;$('#resetCol').textContent='Gailu honetako bilduma ezabatu';toast('Bilduma ezabatuta')}else{$('#resetCol').dataset.sure=1;$('#resetCol').textContent='Ziur zaude? Sakatu berriro'}});
+$('#dropDraft').addEventListener('click',()=>{store.del(K_CFG);CFG=JSON.parse(JSON.stringify(BASE));showAdmin();toast('Argitaratutako ezarpenak berreskuratuta')});
+
+/* ---------- bideratzea ---------- */
+function route(){
+  const h=location.hash.slice(1),v={sobrea:'v-sobrea',bilduma:'v-bilduma',admin:'v-admin'}[h]||'v-hasiera';
+  $$('.view').forEach(x=>x.classList.toggle('on',x.id===v));$('#zoom').hidden=true;
+  if(!CFG)return;
+  if(v==='v-hasiera')renderHome();
+  if(v==='v-sobrea')newPack();
+  if(v==='v-bilduma')requestAnimationFrame(openAlbum);
+  if(v==='v-admin')showAdmin();
+  scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+(async()=>{
+  route();
+  try{const r=await fetch('config.json?t='+Date.now(),{cache:'no-store'});BASE=await r.json()}catch(e){$('#progTxt').textContent='Ezin izan da bilduma kargatu. Saiatu berriro.';return}
+  const d=store.get(K_CFG);CFG=d&&d.oinarria===BASE.eguneratua?d:BASE;if(d&&CFG===BASE)store.del(K_CFG);
+  route();
+  nums().slice(0,12).forEach(n=>{const i=new Image();i.src=`img/${n}.webp`});
+})();
+}
+</script>
+</body>
+</html>
