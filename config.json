@@ -1,158 +1,299 @@
 {
- "bertsioa": 1,
- "eguneratua": "2026-12-20",
- "guztira": 39,
+ "bertsioa": 2,
+ "bilduma": 2,
+ "eguneratua": "2026-12-27",
+ "guztira": 58,
  "pin": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
  "kromoak": {
   "1": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "2": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "3": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
+  },
+  "4": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "5": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "6": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
   },
   "7": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
+  },
+  "8": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "9": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "10": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "11": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
   },
   "12": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "13": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "14": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "15": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "16": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "17": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "18": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "19": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "20": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "21": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "22": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
+  },
+  "23": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "24": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
   },
   "25": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "26": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "27": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "28": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
   },
   "29": {
-   "efektua": "normala",
+   "efektua": "distira",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 1.5
   },
   "30": {
-   "efektua": "normala",
+   "efektua": "distira",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 1.5
   },
   "31": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "32": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "33": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "34": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "35": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "36": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "37": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "38": {
-   "efektua": "normala",
+   "efektua": "holografikoa",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 0.938
   },
   "39": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "40": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "41": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "42": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "43": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "44": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "45": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "46": {
+   "efektua": "holografikoa",
+   "arraroa": false,
+   "ehunekoa": 0.938
+  },
+  "47": {
    "efektua": "normala",
    "arraroa": false,
-   "ehunekoa": 3.33
+   "ehunekoa": 2.05
+  },
+  "48": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "49": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "50": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "51": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "52": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "53": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "54": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "55": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "56": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "57": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
+  },
+  "58": {
+   "efektua": "normala",
+   "arraroa": false,
+   "ehunekoa": 2.05
   }
  }
 }
