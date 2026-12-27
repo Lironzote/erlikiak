@@ -42,7 +42,7 @@ button,a.btn{font:inherit}
 .frame{position:relative;width:min(100%,520px);background:var(--paper);color:var(--wine);border:3px solid var(--coral);border-radius:22px;padding:58px 22px 30px;box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--coral2),0 24px 50px rgba(42,13,17,.18)}
 .frame .sticker{position:absolute;top:-24px;left:50%;translate:-50%;font-size:30px}
 .fan{--fh:clamp(118px,min(40vw,24dvh),190px);display:flex;justify-content:center;margin:6px 0 14px;height:var(--fh)}
-.fan .card{width:calc((var(--fh) - 22px)*.716);margin:0 -26px;box-shadow:0 10px 24px rgba(42,13,17,.25);animation:bob 5s ease-in-out infinite}
+.fan .card{will-change:transform;width:calc((var(--fh) - 22px)*.716);margin:0 -26px;box-shadow:0 10px 24px rgba(42,13,17,.25);animation:bob 5s ease-in-out infinite}
 .fan .card:nth-child(1){rotate:-14deg;translate:0 18px}
 .fan .card:nth-child(2){z-index:2;animation-delay:-1.6s}
 .fan .card:nth-child(3){rotate:14deg;translate:0 18px;animation-delay:-3.2s}
@@ -91,15 +91,18 @@ button,a.btn{font:inherit}
 .ctrl{display:flex;justify-content:center;gap:12px;padding:0 16px max(20px,env(safe-area-inset-bottom));min-height:64px}
 .ctrl .btn{border-color:#fff;background:transparent;color:#fff;box-shadow:none}
 /* sobrea */
-.pack{position:relative;width:min(64vw,270px,40dvh);aspect-ratio:.6;touch-action:none;cursor:grab;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));animation:enter .7s cubic-bezier(.2,1.4,.4,1) both}
-.pack .float{position:absolute;inset:0;animation:float 4s ease-in-out infinite}
+.pack{position:relative;width:min(64vw,270px,40dvh);aspect-ratio:.6;touch-action:none;cursor:grab;animation:enter .7s cubic-bezier(.2,1.4,.4,1) both}
+.pack .float{position:absolute;inset:0;animation:float 4s ease-in-out infinite;will-change:transform}
+.pack::before{content:"";position:absolute;left:8%;right:8%;bottom:-9%;height:12%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);pointer-events:none}
+.pack.torn::before{opacity:0;transition:opacity .4s}
 @keyframes enter{from{transform:translateY(60vh) rotate(8deg)}}
 @keyframes float{50%{transform:translateY(-10px) rotate(-1.5deg)}}
 .pk{position:absolute;inset:0;transition:transform .7s cubic-bezier(.3,.7,.3,1),opacity .7s}
 .pk.top{clip-path:inset(0 0 83% 0)}
 .pk.body{clip-path:inset(17% 0 0 0)}
 .skin{position:absolute;inset:0;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,#ff7a7a 0%,var(--coral) 40%,#d83a48 100%);color:var(--wine)}
-.skin::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 55%);background-size:250% 100%;animation:sweep 3.5s ease-in-out infinite;mix-blend-mode:soft-light}
+.skin::before{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;background:linear-gradient(105deg,transparent 15%,rgba(255,255,255,.32) 50%,transparent 85%);animation:shineT 3.5s ease-in-out infinite;will-change:transform}
+.pk.top .skin::before{display:none}
 .skin::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px) top/100% 7% no-repeat,repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,transparent 2px 5px) bottom/100% 7% no-repeat}
 .pk-in{position:absolute;inset:21% 9% 18%;background:var(--paper);border-radius:10px;display:grid;place-content:center;text-align:center;gap:4px;box-shadow:inset 0 0 0 3px var(--coral),0 0 0 4px var(--paper)}
 .pk-in .sticker{font-size:clamp(13px,4.5vw,20px);justify-self:center;margin-bottom:6px}
@@ -116,7 +119,7 @@ button,a.btn{font:inherit}
 .pack.torn{cursor:default}.pack.torn .finger,.pack.torn .cut{display:none}
 .pack.torn .pk.top{transform:translate(35%,-90%) rotate(24deg);opacity:0}
 .pack.drop .pk.body{transform:translateY(105%) ;opacity:0}
-@keyframes sweep{0%{background-position:150% 0}60%,100%{background-position:-60% 0}}
+@keyframes shineT{0%{transform:translateX(-110%)}60%,100%{transform:translateX(260%)}}
 /* kromo pila */
 #stack{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
 #stack.live{pointer-events:auto;touch-action:none;cursor:pointer}
@@ -137,11 +140,13 @@ button,a.btn{font:inherit}
 .rc.open .tag{opacity:1}
 .tag span{font-weight:800;font-size:13px;padding:4px 10px;border-radius:99px;background:#fff;color:var(--wine);white-space:nowrap}
 .tag .n{background:var(--coral);color:#fff}.tag .r{background:var(--gold)}.tag .h{background:linear-gradient(90deg,#ff9bd6,#9be7ff,#fff59b)}
-#burst{position:absolute;width:150vmax;height:150vmax;left:50%;top:50%;translate:-50% -50%;pointer-events:none;opacity:0;transition:opacity .5s;background:repeating-conic-gradient(from 0deg,var(--bc,rgba(242,179,61,.35)) 0 6deg,transparent 6deg 18deg);mask:radial-gradient(closest-side,#000 10%,transparent 70%);-webkit-mask:radial-gradient(closest-side,#000 10%,transparent 70%);animation:spin 18s linear infinite}
+#burst{position:absolute;width:min(120vmax,1100px);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;pointer-events:none;opacity:0;transition:opacity .5s;mask:radial-gradient(closest-side,#000 10%,transparent 70%);-webkit-mask:radial-gradient(closest-side,#000 10%,transparent 70%)}
+#burst i{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg,var(--bc,rgba(242,179,61,.35)) 0 6deg,transparent 6deg 18deg);animation:spin 18s linear infinite paused;will-change:transform}
+#burst.on i{animation-play-state:running}
 #burst.on{opacity:1}
-@keyframes spin{to{rotate:360deg}}
+@keyframes spin{to{transform:rotate(360deg)}}
 /* laburpena */
-#sum{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 16px;background:rgba(26,7,10,.86);backdrop-filter:blur(6px);animation:fade .4s both}
+#sum{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 16px;background:rgba(26,7,10,.94);animation:fade .4s both}
 #sum[hidden]{display:none}
 @keyframes fade{from{opacity:0}}
 #sum h2{font-size:clamp(30px,8vw,44px);margin-bottom:4px}
@@ -156,7 +161,7 @@ button,a.btn{font:inherit}
 <section id="v-sobrea" class="view">
   <div class="topbar"><a href="#">‹ Hasiera</a><span class="chip" id="packCount"></span></div>
   <div id="stage">
-    <div id="burst"></div>
+    <div id="burst"><i></i></div>
     <div class="pack" id="pack" tabindex="0" role="button" aria-label="Sobrea: irristatu hatza marran zehar irekitzeko, edo sakatu Enter"></div>
     <div id="stack"></div>
   </div>
@@ -197,10 +202,9 @@ button,a.btn{font:inherit}
 .slot.has *{pointer-events:none}
 .slot .card{width:100%;height:100%;border-radius:.7cqw;box-shadow:0 .35cqw .7cqw rgba(42,13,17,.3)}
 .slot .cnt{position:absolute;bottom:3%;right:4%;background:var(--wine);color:#fff;font-weight:800;font-size:2.8cqw;padding:.3cqw 1.4cqw;border-radius:9cqw;z-index:6}
-.lblc{width:100%;height:100%;border-radius:.7cqw;background:var(--paper);box-shadow:inset 0 0 0 .5cqw var(--coral2),0 .35cqw .7cqw rgba(42,13,17,.2);display:grid;place-content:center;text-align:center;gap:.8cqw}
-.lblc .sticker{font-size:3.2cqw;border-width:.5cqw;justify-self:center}
-.lblc b{font-family:Anton,sans-serif;font-weight:400;font-size:11cqw;line-height:1;color:var(--coral)}
-.lblc small{font-weight:700;font-size:2.8cqw}
+.pgn{position:absolute;bottom:2.2cqw;right:4.5cqw;display:flex;align-items:center;gap:1.2cqw;font-weight:800;font-size:2.9cqw;color:var(--coral)}
+.pg.rt .pgn{right:auto;left:4.5cqw}
+.pgn .sticker{font-size:2.3cqw;border-width:.35cqw;padding:.1em .45em}
 .backc{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:3cqw;padding:10cqw;background:var(--paper);background-image:radial-gradient(rgba(42,13,17,.07) 1px,transparent 1.5px);background-size:4.5cqw 4.5cqw}
 .backc::before{content:"";position:absolute;inset:4cqw;border:.7cqw solid var(--coral);border-radius:4cqw}
 .backc .sticker{font-size:7cqw;justify-self:center;border-width:.8cqw}
@@ -237,12 +241,17 @@ button,a.btn{font:inherit}
 .card{position:relative;aspect-ratio:744/1039;border-radius:4.5%/3.2%;overflow:hidden;background:#fff;isolation:isolate}
 .card img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none}
 .card .sh{position:absolute;inset:0;pointer-events:none;z-index:2}
-.fx-holografikoa .sh{background:linear-gradient(115deg,transparent 5%,rgba(255,70,190,.75) 22%,rgba(70,220,255,.75) 38%,rgba(255,245,90,.75) 54%,rgba(80,255,150,.7) 70%,rgba(160,110,255,.75) 86%,transparent 98%);background-size:300% 300%;background-position:var(--px,0%) var(--py,50%);mix-blend-mode:color-dodge;opacity:.42;animation:holo 5s ease-in-out infinite alternate}
-.fx-holografikoa .sh::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 2px),radial-gradient(circle at 40% 80%,#fff 0 1px,transparent 2px);background-size:23% 17%;mix-blend-mode:overlay;opacity:.9}
-.card.track .sh{animation:none}
-@keyframes holo{from{background-position:0% 30%}to{background-position:100% 70%}}
-.fx-distira .sh{background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.85) 48%,rgba(255,250,220,.4) 52%,transparent 62%);background-size:260% 100%;mix-blend-mode:screen;animation:sweep 3.2s ease-in-out infinite}
+.fx-holografikoa .sh{mix-blend-mode:color-dodge;opacity:.42;overflow:hidden}
+.fx-holografikoa .sh::before{content:"";position:absolute;inset:-60%;background:linear-gradient(115deg,transparent 18%,rgba(255,70,190,.8) 28%,rgba(70,220,255,.8) 36%,rgba(255,245,90,.8) 44%,rgba(80,255,150,.75) 52%,rgba(160,110,255,.8) 60%,transparent 70%);animation:holoT 5s ease-in-out infinite alternate;will-change:transform}
+.fx-holografikoa .sh::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 2px),radial-gradient(circle at 40% 80%,#fff 0 1px,transparent 2px);background-size:23% 17%;opacity:.8}
+@keyframes holoT{from{transform:translate(-22%,-8%)}to{transform:translate(22%,8%)}}
+.card.track .sh::before{animation:none;transform:translate(calc((var(--px,50) - 50) * .5%),calc((var(--py,50) - 50) * .2%))}
+.fx-distira .sh{mix-blend-mode:screen;overflow:hidden}
+.fx-distira .sh::before{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;background:linear-gradient(105deg,transparent 20%,rgba(255,255,255,.85) 48%,rgba(255,250,220,.4) 56%,transparent 80%);animation:shineT 3.2s ease-in-out infinite;will-change:transform}
 .fx-distira .sh::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,#fff 0 1.2px,transparent 2.5px),radial-gradient(circle at 80% 70%,#fff 0 1.2px,transparent 2.5px);background-size:31% 23%;animation:twinkle 1.6s ease-in-out infinite alternate}
+/* albumean eta laburpenean efektuak geldirik: askoz arinagoa */
+.slot .sh::before,.slot .sh::after,.sgrid .sh::before,.sgrid .sh::after{animation:none!important}
+.slot .fx-distira .sh::before,.sgrid .fx-distira .sh::before{transform:translateX(60%)}
 @keyframes twinkle{from{opacity:.15}to{opacity:.95}}
 .card.rare{box-shadow:0 0 0 2px var(--gold),0 0 18px 2px rgba(242,179,61,.8)!important}
 .card.rare::after{content:"★";position:absolute;z-index:3;top:2.5%;right:3.5%;width:1.7em;height:1.7em;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--wine);font-size:clamp(9px,3.5cqw,15px);font-weight:800;box-shadow:0 1px 4px rgba(0,0,0,.3)}
@@ -301,6 +310,7 @@ input:focus,select:focus{border-color:var(--coral);outline:none}
           <button class="btn ghost small" type="button" id="norm">Doitu 100era</button>
         </div>
         <label class="lbl">Albumeko kromo kopurua <input id="guztira" type="number" min="1" max="999" style="width:84px"></label>
+        <label class="lbl">Jada dituzunak ateratzeko aukera <input id="errep" type="number" min="0" max="100" step="5" style="width:74px">%</label>
       </div>
     </div>
     <div class="rows" id="rows"></div>
@@ -339,7 +349,7 @@ const nums=()=>Object.keys(CFG.kromoak).map(Number).filter(n=>n>0).sort((a,b)=>a
 const info=n=>CFG.kromoak[n]||{efektua:'normala',arraroa:false,ehunekoa:0};
 const rank=n=>{const c=info(n);return (c.arraroa?3:0)+(c.efektua==='holografikoa'?2:c.efektua==='distira'?1:0)};
 const fx=n=>{const c=info(n);return 'fx-'+(c.efektua||'normala')+(c.arraroa?' rare':'')};
-const cardHTML=n=>`<div class="card ${fx(n)}"><img src="img/${+n}.webp" alt="${+n}. kromoa" draggable="false" loading="lazy"><i class="sh"></i></div>`;
+const cardHTML=(n,big)=>`<div class="card ${fx(n)}"><img src="img/${big?"":"t/"}${+n}.webp" alt="${+n}. kromoa" draggable="false" decoding="async"${big?"":" loading=\"lazy\""}><i class="sh"></i></div>`;
 const owned=()=>nums().filter(n=>COL.k[n]>0).length;
 const total=()=>Math.max(+CFG.guztira||0,...nums());
 
@@ -347,7 +357,7 @@ const total=()=>Math.max(+CFG.guztira||0,...nums());
 document.addEventListener('pointermove',e=>{
   const c=e.target.closest&&e.target.closest('.fx-holografikoa');if(!c)return;
   const r=c.getBoundingClientRect();c.classList.add('track');
-  c.style.setProperty('--px',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--py',((e.clientY-r.top)/r.height*100)+'%');
+  c.style.setProperty('--px',((e.clientX-r.left)/r.width*100).toFixed(1));c.style.setProperty('--py',((e.clientY-r.top)/r.height*100).toFixed(1));
 },{passive:true});
 
 /* ---------- hasiera ---------- */
@@ -362,7 +372,8 @@ function renderHome(){
 const SKIN=`<div class="skin"><div class="pk-t">KAIXO! · SOBREA</div><div class="pk-in"><span class="sticker">KAIXO!</span><b>URTE BATEN</b><em>ERLIKIAK</em><small>2026</small></div><div class="pk-n">6 KROMO</div></div>`;
 let P=null; // sobrearen egoera
 function draw(){
-  const list=nums().map(n=>[n,Math.max(0,+info(n).ehunekoa||0)]).filter(x=>x[1]>0);
+  const rep=Math.min(1,Math.max(0,(CFG.errepikatuak??50)/100)); // jada dituzunak: probabilitatea erdira (lehenetsia)
+  const list=nums().map(n=>[n,Math.max(0,+info(n).ehunekoa||0)*(COL.k[n]>0?rep:1)]).filter(x=>x[1]>0);
   if(!list.length)return null;
   const out=[];
   while(out.length<6&&list.length){ // sobre berean ez da kromo bera bi aldiz ateratzen
@@ -396,7 +407,7 @@ $('#pack').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&P&&
 function tear(){
   const got=draw();
   if(!got){$('#hint').textContent='Ez dago kromorik sobrean jartzeko. Administratzaileak ehunekoak ezarri behar ditu.';return}
-  P.phase='open';const pk=$('#pack');pk.classList.add('torn');
+  P.phase='open';const pk=$('#pack');pk.classList.add('torn');got.forEach(n=>{const i=new Image();i.src=`img/${n}.webp`});
   if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}
   // bildumara gorde (berehala, erdian irtenez gero ere ez galtzeko)
   const seen={};P.cards=got.sort((a,b)=>rank(a)-rank(b)).map(n=>{const isNew=!(COL.k[n]>0)&&!seen[n];seen[n]=1;COL.k[n]=(COL.k[n]||0)+1;return{n,isNew}});
@@ -409,7 +420,7 @@ function buildStack(){
   const st=$('#stack'),L=P.cards.length;
   st.innerHTML=P.cards.map((c,i)=>{const k=L-1-i,cc=P.cards[k],inf=info(cc.n);
     const tease=inf.arraroa?'tease-r':inf.efektua==='holografikoa'?'tease-h':inf.efektua==='distira'?'tease-d':'';
-    return `<div class="rc" data-k="${k}" data-tease="${tease}" style="--i:${i}"><div class="tag">${cc.isNew?'<span class="n">BERRIA!</span>':''}${label(cc.n)}</div><div class="flip"><div class="face">${cardHTML(cc.n)}</div><div class="face bk"><img src="img/atzea.webp" alt=""></div></div></div>`}).join('');
+    return `<div class="rc" data-k="${k}" data-tease="${tease}" style="--i:${i}"><div class="tag">${cc.isNew?'<span class="n">BERRIA!</span>':''}${label(cc.n)}</div><div class="flip"><div class="face">${cardHTML(cc.n,1)}</div><div class="face bk"><img src="img/atzea.webp" alt=""></div></div></div>`}).join('');
   P.idx=0;st.classList.add('live');$('#skip').hidden=false;prep();
 }
 const cur=()=>$(`#stack .rc[data-k="${P.idx}"]`);
@@ -447,21 +458,20 @@ $('#again').addEventListener('click',newPack);
 /* ---------- albuma ---------- */
 let book=null;
 function pagesHTML(spread){
-  const t=total(),N=Math.ceil(t/8),have=new Set(nums()),out=[];
+  const t=total(),N=Math.ceil(t/9),have=new Set(nums()),out=[];
   const holes='<div class="holes"><i></i><i></i><i></i><i></i></div>';
   out.push(`<div class="page cover" data-density="hard"><img src="img/azala.webp" alt="Urte baten erlikiak — azala"></div>`);
-  const pageHTML=(inner,idx)=>`<div class="page"><div class="pg${spread&&idx%2===1?' rt':''}">${holes}${inner}</div></div>`;
+  const pageHTML=(inner,idx,lbl)=>`<div class="page"><div class="pg${spread&&idx%2===1?' rt':''}">${holes}${inner}${lbl?`<div class="pgn"><span class="sticker">KAIXO!</span>${idx}. orria</div>`:''}</div></div>`;
   for(let p=0;p<N;p++){
     let cells='';
-    for(let s=0;s<8;s++){const n=p*8+s+1;
+    for(let s=0;s<9;s++){const n=p*9+s+1;
       if(n>t){cells+='<div class="slot empty"></div>';continue}
       const c=COL.k[n]||0;
       cells+=have.has(n)&&c>0?`<button class="slot has" data-n="${n}" aria-label="${n}. kromoa">${cardHTML(n)}${c>1?`<b class="cnt">x${c}</b>`:''}</button>`:`<div class="slot empty"><span>${n}</span></div>`;
     }
-    cells+=`<div class="slot"><div class="lblc"><span class="sticker">KAIXO!</span><b>${p+1}</b><small>orria</small></div></div>`;
-    out.push(pageHTML(`<div class="sheet">${cells}</div>`,p+1));
+    out.push(pageHTML(`<div class="sheet">${cells}</div>`,p+1,1));
   }
-  if(N%2)out.push(pageHTML(`<div class="sheet">${'<div class="slot empty"></div>'.repeat(9)}</div>`,N+1));
+  if(N%2)out.push(pageHTML(`<div class="sheet">${'<div class="slot empty"></div>'.repeat(9)}</div>`,N+1,0));
   const o=owned(),done=o>=t;
   out.push(`<div class="page" data-density="hard"><div class="backc"><span class="sticker">KAIXO!</span><h2>URTE BATEN<em>ERLIKIAK</em></h2><div class="big">${o}/${t}</div><p>${done?'Bilduma osatu duzu! Zorionak!':'Jarraitu sobreak irekitzen bilduma osatzeko.'}</p><p style="opacity:.7">Oroitzapenen bilduma · 2026</p></div></div>`);
   return out;
@@ -475,8 +485,10 @@ function openAlbum(){
   box.style.width=W+'px';
   const el=document.createElement('div');box.appendChild(el);
   el.innerHTML=pagesHTML(spread).join('');
-  book=new St.PageFlip(el,{width:1100,height:1556,size:'stretch',minWidth:spread?40:Math.floor(W/2)+1,maxWidth:pw+2,minHeight:40,maxHeight:6000,showCover:true,usePortrait:true,mobileScrollSupport:false,maxShadowOpacity:.45,flippingTime:750,disableFlipByClick:true,swipeDistance:25});
+  book=new St.PageFlip(el,{width:1100,height:1556,size:'stretch',minWidth:spread?40:Math.floor(W/2)+1,maxWidth:pw+2,minHeight:40,maxHeight:6000,showCover:true,usePortrait:true,mobileScrollSupport:false,maxShadowOpacity:.3,flippingTime:650,disableFlipByClick:true,swipeDistance:25});
   book.loadFromHTML(el.querySelectorAll('.page'));
+  // liburutegiaren akatsa: mugikorrean (orri bakarra) atzera ezin zen joan. Botoi eta irristatzeetarako baimendu.
+  for(const m of ['flipPrev','flipNext']){const f=book[m].bind(book);book[m]=c=>{const st=book.getSettings();st.disableFlipByClick=false;try{f(c)}finally{st.disableFlipByClick=true}}}
   book.on('flip',pager);book.on('init',pager);
   setTimeout(pager,50);
   $('#albProg').textContent=`${owned()} / ${total()}`;
@@ -484,7 +496,7 @@ function openAlbum(){
 function pager(){
   if(!book)return;const i=book.getCurrentPageIndex(),n=book.getPageCount();
   $('#pPrev').disabled=i<=0;$('#pNext').disabled=i>=n-1||(book.getOrientation&&book.getOrientation()==='landscape'&&i>=n-2&&i!==0);
-  $('#pInfo').textContent=i===0?'Azala':i>=n-1?'Kontrazala':`${i}. orria`+(book.getOrientation()==='landscape'&&i+1<n-1?` – ${i+1}.`:'');
+  $('#pInfo').textContent=i===0?'Azala':i>=n-1?'Kontrazala':`${i}. orria`+(book.getOrientation()==='landscape'&&i+1<=Math.ceil(total()/9)?` – ${i+1}.`:'');
 }
 $('#pPrev').addEventListener('click',()=>book&&book.flipPrev());
 $('#pNext').addEventListener('click',()=>book&&book.flipNext());
@@ -493,7 +505,7 @@ let rt,lastSize=[0,0];addEventListener('resize',()=>{if(location.hash!=='#bildum
 $('#bookBox').addEventListener('click',e=>{const b=e.target.closest('.slot.has');if(b)zoom(+b.dataset.n)});
 function zoom(n){
   const c=info(n),t=[];if(c.efektua==='holografikoa')t.push('Holografikoa');if(c.efektua==='distira')t.push('Distiratsua');if(c.arraroa)t.push('★ Arraroa');
-  $('#zFront').innerHTML=cardHTML(n);$('#zc').classList.remove('back');
+  $('#zFront').innerHTML=cardHTML(n,1);$('#zc').classList.remove('back');
   $('#zInfo').textContent=`${n}. kromoa`+(COL.k[n]>1?` · x${COL.k[n]}`:'')+(t.length?' · '+t.join(' · '):'')+' — sakatu buelta emateko';
   $('#zoom').hidden=false;
 }
@@ -511,7 +523,7 @@ let D=null,unlocked=false;
 $('#lock').addEventListener('submit',async e=>{e.preventDefault();const h=await sha($('#pin').value.trim());if(h===CFG.pin){unlocked=true;$('#pin').value='';$('#pinErr').textContent='';showAdmin()}else $('#pinErr').textContent='PIN okerra'});
 function showAdmin(){
   $('#lock').hidden=unlocked;$('#adm').hidden=!unlocked;if(!unlocked)return;
-  D=JSON.parse(JSON.stringify(CFG));$('#guztira').value=D.guztira;ghUI();
+  D=JSON.parse(JSON.stringify(CFG));$('#guztira').value=D.guztira;$('#errep').value=D.errepikatuak??50;ghUI();
   $('#rows').innerHTML=nums().map(n=>{const c=D.kromoak[n];return `<div class="r" data-n="${n}"><div class="th"><img src="img/${n}.webp" alt=""><span class="num">${n}</span></div>
   <select aria-label="${n}. kromoaren efektua" data-f="efektua"><option value="normala">Normala</option><option value="distira">Distiratsua</option><option value="holografikoa">Holografikoa</option></select>
   <label class="chk"><input type="checkbox" data-f="arraroa">Arraroa</label>
@@ -534,6 +546,7 @@ function calc(){
 $('#rows').addEventListener('input',e=>{const r=e.target.closest('.r');if(!r)return;const f=e.target.dataset.f,c=D.kromoak[r.dataset.n];c[f]=f==='arraroa'?e.target.checked:f==='ehunekoa'?Math.max(0,+e.target.value||0):e.target.value;calc()});
 $('#rows').addEventListener('change',e=>$('#rows').dispatchEvent(new Event('input')));
 $('#guztira').addEventListener('input',e=>{D.guztira=Math.max(1,+e.target.value||1)});
+$('#errep').addEventListener('input',e=>{D.errepikatuak=Math.min(100,Math.max(0,+e.target.value||0))});
 $('#eq').addEventListener('click',()=>{const L=nums(),v=Math.round(10000/L.length)/100;L.forEach(n=>D.kromoak[n].ehunekoa=v);$$('#rows [data-f=ehunekoa]').forEach(i=>i.value=v);calc()});
 $('#norm').addEventListener('click',()=>{const L=nums(),s=L.reduce((a,n)=>a+(+D.kromoak[n].ehunekoa||0),0);if(!s)return;L.forEach(n=>D.kromoak[n].ehunekoa=Math.round(D.kromoak[n].ehunekoa/s*10000)/100);$$('#rows .r').forEach(r=>r.querySelector('[data-f=ehunekoa]').value=D.kromoak[r.dataset.n].ehunekoa);calc()});
 const toast=t=>{$('#toast').textContent=t;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').textContent='',5000)};
